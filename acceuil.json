@@ -1,0 +1,13 @@
+{
+  "nom": "John Doe",
+  "metier": "Designer graphique",
+  "accroche": "Design et scénographie sur la Côte d'Azur.",
+  "a_propos": "Diplômé en design graphique, je conçois des lieux où la lumière et la matière guident l'usage, du concept au détail d'exécution.",
+  "email": "john.doe@exemple.fr",
+  "telephone": "06 12 34 56 78",
+  "ville": "Nice",
+  "instagram": "https://instagram.com/johndoe",
+  "behance": "https://behance.net/johndoe",
+  "logiciels": ["SketchUp", "V-Ray", "AutoCAD", "Photoshop"],
+  "projets": ["etude-logo", "redesign interface", "site web monaco"]
+}

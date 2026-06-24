@@ -1,0 +1,110 @@
+/*
+Reglages visuels globaux
+Police principale : Arial, sans-serif
+Police des titres : Georgia, serif
+Couleur du texte : #1f1f1f
+Couleur du texte secondaire : #6b6b6b
+Couleur de fond : #f8f6f1
+Couleur de fond des blocs : #ffffff
+Couleur d'accent : #8a5a44
+Couleur des contours : #ded8cf
+Arrondi des coins : 0.5rem
+Epaisseur des contours : 1px
+Espacement de section : 5rem
+Espacement interne : 1.5rem
+*/
+
+:root {
+  --police-principale: futura, sans-serif;
+  --police-titres: Georgia, serif;
+  --couleur-texte: #1f1f1f;
+  --couleur-texte-secondaire: #6b6b6b;
+  --couleur-fond: #f8f6f1;
+  --couleur-bloc: #ffffff;
+  --couleur-accent: #8a5a44;
+  --couleur-contour: #ded8cf;
+  --arrondi: 0.5rem;
+  --contour: 1px;
+  --espacement-section: 5rem;
+  --espacement-interne: 1.5rem;
+}
+
+/* Zone generale de la page. */
+body {
+  background: var(--couleur-fond);
+  color: var(--couleur-texte);
+  font-family: var(--police-principale);
+}
+
+/* Zone des titres. */
+h1,
+h2,
+h3,
+.navbar-brand {
+  color: var(--couleur-texte);
+  font-family: var(--police-titres);
+}
+
+/* Zone des liens. */
+a {
+  color: var(--couleur-accent);
+}
+
+/* Zone du texte secondaire. */
+.text-secondary,
+.small,
+figcaption {
+  color: var(--couleur-texte-secondaire) !important;
+}
+
+/* Zone des sections principales. */
+.section {
+  padding-bottom: var(--espacement-section);
+  padding-top: var(--espacement-section);
+}
+
+/* Zone des cartes et blocs. */
+.card,
+.project-block {
+  background: var(--couleur-bloc);
+  border: var(--contour) solid var(--couleur-contour);
+  border-radius: var(--arrondi);
+}
+
+/* Zone des contenus encadres. */
+.card-body,
+.project-block {
+  padding: var(--espacement-interne);
+}
+
+/* Zone des images. */
+.img-fluid,
+.card-img-top {
+  border-radius: var(--arrondi);
+}
+
+/* Zone des contours sobres. */
+.border-top,
+.border-bottom {
+  border-color: var(--couleur-contour) !important;
+}
+
+/* Zone des badges de competences. */
+.badge {
+  background: var(--couleur-bloc);
+  border: var(--contour) solid var(--couleur-contour);
+  color: var(--couleur-texte);
+  font-weight: 400;
+}
+
+/* Zone des boutons. */
+.btn-outline-dark {
+  border-color: var(--couleur-accent);
+  color: var(--couleur-accent);
+}
+
+.btn-outline-dark:hover {
+  background: var(--couleur-accent);
+  border-color: var(--couleur-accent);
+  color: var(--couleur-bloc);
+}
