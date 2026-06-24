@@ -1,0 +1,10 @@
+{
+  "titre": "SiteWeb Monaco",
+  "discipline": "Webdesign",
+  "annee": 2026,
+  "lieu": "Nice",
+  "description": "Redsign d'interface",
+  "Lien": "https://www.monaco.com",
+  "Template": "slideshow",
+  "images": ["hero.jpeg", "1.jpeg", "2.jpeg", "3.jpeg"]
+}
